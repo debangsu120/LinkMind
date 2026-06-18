@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+*.egg
+venv/
+.venv/
+env/
+
+# Node
+node_modules/
+
+# Vite / build output
+dist/
+
+# Environment / secrets
+.key
+.env
+.env.local
+.env.*.local
+
+# Runtime data
+data/*.db
+data/*.sqlite
+
+# Model files (large binaries, downloaded at runtime)
+models/
+
+# OS files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+
+# IDE
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
